@@ -6,6 +6,6 @@ environment:
   sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
-  at_client: ^4.0.0
+  at_client: ^4.5.1
   at_cli_commons: ^4.0.0
   args: ^2.4.0
